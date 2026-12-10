@@ -1,0 +1,7 @@
+name = "blind_spot_demo"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
